@@ -26,9 +26,9 @@ author:
   avatar           : "2023Bartnick.jpg"
   name             : "Charlotte (Amann-)Bartnick"
   pronouns         : "she/her"  
-  bio              : #"Short biography for the left-hand sidebar"
-  location         : "Freiburg"
-  employer         : #"soon Lyon 1 University"
+  bio              : "postdoc in model theory"
+  location         : "Room 224, Institut Camille Jordan, Université Claude Bernard Lyon1, 43 boulevard du 11 novembre 1918, 69622 Villeurbanne cedex, France"
+  employer         : "Lyon 1 University"
   uri              : # URL
   email            : "charlott.bartnick@math.uni-freiburg.de" 
 
