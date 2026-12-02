@@ -14,6 +14,7 @@ Postdoc in the [logic group](http://math.univ-lyon1.fr/~logicum/logique/index.ph
 
 ## Education
 | 2022 - 2026 | Doctoral Degree (Dr. rer. nat.)  in Mathematics at the University of Freiburg, supervised by [Prof. Dr. Amador Martin-Pizarro](https://home.mathematik.uni-freiburg.de/pizarro/index-e.html) |
+
 | 2020 - 2022 | M.Sc. in Mathematics at the University of Freiburg |
 
 
