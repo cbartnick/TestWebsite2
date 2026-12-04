@@ -21,6 +21,6 @@ The setting includes in particular the theories of separably closed fields of ar
 
 ## My PhD Thesis
 
-3. **Expansions of stable theories**, supervised by [Amador Martin-Pizarro](https://home.mathematik.uni-freiburg.de/pizarro/index-e.html) available on [Freidok] https://freidok.uni-freiburg.de/data/284083)
+3. **Expansions of stable theories**, supervised by [Amador Martin-Pizarro](https://home.mathematik.uni-freiburg.de/pizarro/index-e.html) available on [Freidok](https://freidok.uni-freiburg.de/data/284083)
 The thesis contains the results of the article "Stationarity and elimination of imaginaries in stable and simple theories" and an expanded version of the preprint "Embedding stable groups into algebraic groups". Moreover, Chapter 2 gives a general introduction to the theories of fields I am usually interested in. The last chapter contains some otherwise unpublished minor results on beautiful pairs: We show that Poizat's formula for the U-rank in beautiful pairs of algebraically closed fields holds more generally for beautiful pairs of any strongly minimal theory (with geometric elimination of imaginaries). Moreover, we prove  in a slightly generalized setting that the theory of beautiful pairs of Hrushovski's new strongly minimal set is CM-trivial.
 
